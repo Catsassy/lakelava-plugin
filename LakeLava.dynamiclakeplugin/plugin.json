@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.tong.plugins.lakelava",
+  "name": "LakeLava",
+  "version": "1.2.5",
+  "developerName": "Tong",
+  "executable": "LakeLava",
+  "arguments": [],
+  "icon": "icon.png",
+  "autoStart": true,
+  "permissions": [
+    "accessibility",
+    "calendar"
+  ],
+  "lake": {
+    "size": "big",
+    "glance": {
+      "systemImage": "square.grid.2x2"
+    }
+  },
+  "settings": [
+    {
+      "id": "startTab",
+      "type": "select",
+      "title": "Open On Tab",
+      "description": "Tab shown when the lake opens",
+      "systemImage": "rectangle.topthird.inset.filled",
+      "tint": "cyan",
+      "options": [
+        {
+          "title": "Last Used",
+          "systemImage": "clock.arrow.circlepath"
+        },
+        {
+          "title": "Windows",
+          "systemImage": "rectangle.stack"
+        },
+        {
+          "title": "Arrange",
+          "systemImage": "uiwindow.split.2x1"
+        },
+        {
+          "title": "Clipboard",
+          "systemImage": "doc.on.clipboard"
+        },
+        {
+          "title": "Calendar",
+          "systemImage": "calendar"
+        },
+        {
+          "title": "Microphone",
+          "systemImage": "mic.fill"
+        },
+        {
+          "title": "Close All",
+          "systemImage": "xmark.square"
+        },
+        {
+          "title": "Quick Notes",
+          "systemImage": "note.text"
+        },
+        {
+          "title": "Translate",
+          "systemImage": "character.bubble"
+        },
+        {
+          "title": "Screenshot",
+          "systemImage": "camera.viewfinder"
+        }
+      ],
+      "default": "Last Used"
+    },
+    {
+      "id": "windowClick",
+      "type": "select",
+      "title": "Window Click Action",
+      "description": "What happens when you click a window in the Windows tab",
+      "systemImage": "cursorarrow.click",
+      "tint": "cyan",
+      "options": [
+        {
+          "title": "Switch Only",
+          "systemImage": "macwindow"
+        },
+        {
+          "title": "Fill Screen",
+          "systemImage": "arrow.up.left.and.arrow.down.right"
+        },
+        {
+          "title": "Native Full Screen",
+          "systemImage": "rectangle.inset.filled"
+        }
+      ],
+      "default": "Switch Only"
+    },
+    {
+      "id": "showApps",
+      "type": "switch",
+      "title": "Show Apps Without Windows",
+      "description": "Also list running apps that have no window on screen",
+      "systemImage": "square.grid.2x2",
+      "tint": "blue",
+      "default": true
+    },
+    {
+      "id": "maxItems",
+      "type": "slider",
+      "title": "Maximum Windows",
+      "systemImage": "rectangle.stack",
+      "tint": "indigo",
+      "min": 4,
+      "max": 14,
+      "step": 1,
+      "suffix": "items",
+      "default": 12
+    },
+    {
+      "id": "arrangeGap",
+      "type": "slider",
+      "title": "Window Gap",
+      "description": "Space between windows when arranging",
+      "systemImage": "square.split.2x2",
+      "tint": "cyan",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "suffix": "px",
+      "default": 0
+    },
+    {
+      "id": "arrangeClose",
+      "type": "switch",
+      "title": "Close Lake After Arranging",
+      "description": "Hide the lake after moving windows so you can see the result",
+      "systemImage": "rectangle.compress.vertical",
+      "tint": "cyan",
+      "default": true
+    },
+    {
+      "id": "historySize",
+      "type": "slider",
+      "title": "Clipboard History",
+      "description": "Number of unpinned clipboard items to keep",
+      "systemImage": "doc.on.clipboard",
+      "tint": "cyan",
+      "min": 5,
+      "max": 20,
+      "step": 1,
+      "suffix": "items",
+      "default": 15
+    },
+    {
+      "id": "autoPaste",
+      "type": "switch",
+      "title": "Paste After Copy",
+      "description": "Close the lake and press Cmd+V in the front app",
+      "systemImage": "keyboard",
+      "tint": "orange",
+      "default": false
+    },
+    {
+      "id": "maxEvents",
+      "type": "slider",
+      "title": "Events Shown",
+      "description": "Maximum events listed for the selected day",
+      "systemImage": "calendar",
+      "tint": "red",
+      "min": 2,
+      "max": 10,
+      "step": 1,
+      "suffix": "events",
+      "default": 8
+    },
+    {
+      "id": "micIndicator",
+      "type": "switch",
+      "title": "Show Muted Mic in Notch",
+      "description": "Keep a red mic icon in the notch while the microphone is muted",
+      "systemImage": "mic.slash.fill",
+      "tint": "red",
+      "default": true
+    },
+    {
+      "id": "autoCopyTranslation",
+      "type": "switch",
+      "title": "Copy Translation Automatically",
+      "description": "Put each translation on the clipboard",
+      "systemImage": "doc.on.clipboard",
+      "tint": "cyan",
+      "default": true
+    },
+    {
+      "id": "shotAction",
+      "type": "select",
+      "title": "After Screenshot",
+      "description": "What CleanShot X does after a capture",
+      "systemImage": "camera.viewfinder",
+      "tint": "indigo",
+      "options": [
+        {
+          "title": "CleanShot Default",
+          "systemImage": "gearshape"
+        },
+        {
+          "title": "Copy",
+          "systemImage": "doc.on.doc"
+        },
+        {
+          "title": "Save",
+          "systemImage": "square.and.arrow.down"
+        },
+        {
+          "title": "Annotate",
+          "systemImage": "pencil.tip"
+        },
+        {
+          "title": "Pin",
+          "systemImage": "pin"
+        },
+        {
+          "title": "Upload",
+          "systemImage": "icloud.and.arrow.up"
+        }
+      ],
+      "default": "CleanShot Default"
+    }
+  ]
+}

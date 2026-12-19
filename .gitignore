@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Build output (release zips go to GitHub Releases)
+build/
+*.zip
+*.log
+*.bak*
+
+# Compiled plugin binary (built by build.sh)
+*.dynamiclakeplugin/*
+!*.dynamiclakeplugin/plugin.json
+!*.dynamiclakeplugin/icon.png
